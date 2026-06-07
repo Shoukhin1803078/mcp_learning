@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+mcp
+langchain
+langchain-mcp-adapters
+langchain-openai
+langgraph
+tavily-python
+psycopg2-binary
+python-dotenv
