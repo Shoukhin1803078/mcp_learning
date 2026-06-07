@@ -1,5 +1,25 @@
 # mcp_learning
 
+# Project Structure
+
+```
+(venv) (base) mdalamintokder@Mds-MacBook-Air mcp_learning % tree
+.
+├── Dockerfile
+├── Explain.md
+├── README.md
+├── app.py
+├── docker-compose.yml
+├── logs
+│   └── docker-compose.log
+├── mcp_server
+│   ├── db_server.py
+│   └── search_server.py
+├── requirements.txt
+└── start.sh
+```
+
+
 A simple **FastAPI** app that talks to **two MCP servers** and lets an OpenAI agent use their tools:
 
 - `db_server.py` &rarr; `query_database` (PostgreSQL `employees` table)
